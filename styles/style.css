@@ -2,6 +2,7 @@
     margin: 0px;
     padding: 0px;
     box-sizing: border-box;
+    font-family: "Mulish", sans-serif;
 }
 
 .btn {
@@ -114,4 +115,58 @@ nav>ul>li>a>span {
     outline: none;
     border: none;
     margin-right: 10px;
+}
+
+/* BANNER ROUNDED MIC */
+.rounded-mic-parant {
+    position: relative;
+    /* background-color: chartreuse; */
+
+}
+
+.banner-section .rounded-mic-parant .rounded-shape {
+    width: 170px;
+    height: auto;
+
+}
+
+.banner-section .rounded-mic-parant .mic {
+    width: 70px;
+    height: auto;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.banner-section .rounded-mic-parant span {
+    background-color: #00ff88;
+    color: #131318;
+    font-weight: 700;
+    padding: 6px 15px;
+    border-radius: 20px;
+    display: inline-block;
+    position: absolute;
+    top: -9px;
+    left: 364px;
+}
+
+/* Destination section */
+.destination-section {
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.destination-section>h2 {
+    font-weight: 700;
+    font-size: 40px;
+    color: #131318;
+}
+
+.destination-section>p {
+    line-height: 40px;
+    color: rgba(19, 19, 24, 0.7);
 }
