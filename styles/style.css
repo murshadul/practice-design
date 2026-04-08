@@ -1,0 +1,117 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.btn {
+    padding: 15px 20px;
+    border: none;
+    border-radius: 10px;
+    background-color: #FF5400;
+    color: #FFFFFF;
+    cursor: pointer;
+}
+
+.container {
+    max-width: 1250px;
+    margin: auto;
+}
+
+/* Header Section */
+nav {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    /* background-color: aquamarine; */
+    margin: auto;
+    padding: 10px 5px;
+    align-items: center;
+}
+
+nav>div {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+
+nav>div>img {
+    width: 50px;
+    height: 50px;
+
+}
+
+nav>div>h3 {
+    color: #131318;
+    font-size: 36px;
+    font-weight: 700px;
+}
+
+nav>div>h3>span {
+    color: #FF5400;
+}
+
+nav>ul {
+    display: flex;
+    justify-content: center;
+    font-size: 18px;
+    gap: 44px;
+    list-style: none;
+
+}
+
+nav>ul>li>a {
+    text-decoration: none;
+    color: #424247;
+}
+
+nav>ul>li>a>span {
+    color: #FF5400;
+}
+
+/* Banner Section */
+.banner-section {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.71), rgba(90, 43, 43, 0.372)), url(../img/Group\ 13\ \(1\)\ \(1\).png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    min-height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+
+}
+
+.banner-section>div>h2 {
+    font-size: 64px;
+    font-style: 700px;
+
+    margin-bottom: 24px;
+}
+
+.banner-section>div>p {
+    max-width: 676px;
+    margin-bottom: 24px;
+
+}
+
+.banner-section>form {
+    background-color: rgba(255, 255, 255, 0.358);
+    padding: 15px;
+    border-radius: 15px;
+
+
+}
+
+.banner-section>form>select,
+.banner-section>form>input[type="text"] {
+    padding: 15px;
+    border-radius: 15px;
+    background-color: #FFFFFF;
+    outline: none;
+    border: none;
+    margin-right: 10px;
+}

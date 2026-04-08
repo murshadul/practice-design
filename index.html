@@ -6,14 +6,53 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Responsive design Practice</title>
     <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
 
 <body>
     <header>
-        <nav>
-
+        <!-- Header Section -->
+        <nav class="container">
+            <div>
+                <img src="img/logo.png" alt="">
+                <h3>Hero <span>Travel</span></h3>
+            </div>
+            <ul>
+                <li><a href="#" class="" id=""><span>Home</span></a></li>
+                <li><a href="#" class="" id="">Packages</a></li>
+                <li><a href="#" class="" id="">Blog</a></li>
+                <li><a href="#" class="" id="">Contact</a></li>
+            </ul>
         </nav>
     </header>
+    <main>
+        <section class="container banner-section">
+            <div class="">
+                <h2>Explore Your Travel</h2>
+                <p>Dolor sit amet consectetur. Nullam suspendisse vitae ultricies dolor adipiscing. In et odio enim ac
+                    quis sapien urna eu phasellus.</p>
+            </div>
+            <form action="">
+                <input type="text" placeholder="Where go">
+                <select name="When" id="">
+                    <option value="When" selected disabled>When</option>
+                    <option value="tatse">taste 1</option>
+                    <option value="tatse">taste 2</option>
+                    <option value="tatse">taste 3</option>
+                </select>
+                <select name="" id="">
+                    <option value="Select type" selected disabled> select type</option>
+                    <option value="taste">tase 1</option>
+                    <option value="taste">tase 2</option>
+                    <option value="taste">tase 3</option>
+
+                </select>
+                <button class="btn"><i class="fa-solid fa-magnifying-glass"></i>Find Now</button>
+            </form>
+        </section>
+    </main>
 </body>
 
 </html>
